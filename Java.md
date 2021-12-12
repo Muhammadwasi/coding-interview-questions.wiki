@@ -1,6 +1,4 @@
-# Java
-
-## Strings
+# Strings
 
 
 <details>
